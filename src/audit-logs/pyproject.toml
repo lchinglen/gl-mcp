@@ -1,6 +1,6 @@
 [project]
 name = "audit-logs-mcp"
-version = "1.0.1"
+version = "1.0.1rc2"
 description = "HPE GreenLake audit-logs MCP Server"
 authors = [
     {name = "HPE GreenLake Platform Team", email = "greenlake-platform@hpe.com"}
@@ -8,6 +8,18 @@ authors = [
 license = {text = "Apache-2.0"}
 readme = "README.md"
 requires-python = ">=3.10"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
 dependencies = [
     "mcp>=1.20.0",
     "pydantic>=2.12.0",
@@ -16,6 +28,12 @@ dependencies = [
     "python-dotenv>=1.2.0",
     "loguru>=0.7.3",
 ]
+
+[project.urls]
+Homepage = "https://github.com/HewlettPackard/gl-mcp"
+Repository = "https://github.com/HewlettPackard/gl-mcp"
+Documentation = "https://github.com/HewlettPackard/gl-mcp/tree/main/src/audit-logs"
+"Bug Tracker" = "https://github.com/HewlettPackard/gl-mcp/issues"
 
 [project.optional-dependencies]
 dev = [
